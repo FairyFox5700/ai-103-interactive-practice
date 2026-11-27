@@ -25,6 +25,19 @@ Azure AI Search, Azure AI Document Intelligence, and Content Safety & Translator
 
 Open [`study-notes/index.html`](study-notes/index.html) to browse them.
 
+## PDF practice question sets
+
+Printable practice-question PDFs, one per exam domain plus a combined full
+question bank with answer keys, live in
+[`pdf-question-sets/`](pdf-question-sets/):
+
+- `00_AI-103_Full_Practice_Question_Bank.pdf` — all domains combined
+- `01_Plan_and_Manage_AI_Solution.pdf`
+- `02_Generative_AI_and_Agentic_Solutions.pdf`
+- `03_Computer_Vision_Solutions.pdf`
+- `04_Text_Analysis_Solutions.pdf`
+- `05_Information_Extraction_Solutions.pdf`
+
 ## Run locally
 
 Open `index.html` directly in a modern browser.
